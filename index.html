@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Truth or Dare - Personal Development</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <div id="welcomeScreen">
+            <h1>🎭 Truth or Dare</h1>
+            <p class="subtitle">
+                A personal development game for English class.<br>
+                36 students, endless possibilities for growth and fun!
+            </p>
+            <button class="btn" onclick="startGame()">Start Game</button>
+        </div>
+
+        <div id="gameScreen" class="game-content">
+            <h1>🎲 Your Turn!</h1>
+            
+            <div class="progress">
+                <strong>Progress:</strong> <span id="progressText">0 / 36</span>
+                <div class="progress-bar">
+                    <div id="progressFill" class="progress-fill" style="width: 0%"></div>
+                </div>
+            </div>
+
+            <div class="card">
+                <div class="label">📢 Asking</div>
+                <div class="name" id="askerName">-</div>
+                 <div class="choice" id="choice">-</div>
+                <div class="question" id="question">-</div>
+            </div>
+
+            <div class="card">
+                <div class="label">🎯 Answering</div>
+                <div class="name" id="answererName">-</div>
+            </div>
+
+            <button class="btn" onclick="nextRound()">Next Question</button>
+        </div>
+
+        <div id="completeScreen" class="complete-screen">
+            <div class="emoji">🎉</div>
+            <h1>Game Complete!</h1>
+            <p class="subtitle">
+                All students have participated.<br>
+                Great job on your personal development journey!
+            </p>
+            <button class="btn" onclick="restartGame()">Play Again</button>
+        </div>
+    </div>
+
+    <script src="script.js">
+    </script>
+</body>
+</html>
